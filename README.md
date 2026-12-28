@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**zaccwang/zaccwang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Machine Learning Engineer | Applied AI & ML Systems**
 
-Here are some ideas to get you started:
+I enjoy building practical AI systems, exploring how models learn and generalize, and turning ideas into reproducible experiments and useful software.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 What I'm exploring
+
+- **LLMs & NLP** — Representation learning, text classification, and multilingual model evaluation.
+- **Deep Learning & ML Systems** — Model architectures, training, optimization, and efficient inference.
+- **AI Agents** — Agent interoperability, tool use, and practical AI applications.
+- **Experimental ML** — Reliable evaluation, ablation studies, and reproducible workflows.
+
+## 🚀 Featured projects
+
+### [RunWeave](https://github.com/zaccwang/runweave)
+
+A privacy-first, browser-native running planner powered by the Open Agentic Web.
+
+`AI Agents` · `JavaScript` · `Browser-native AI`
+
+### [AIGCTrustDetect — COLING 2027](https://github.com/zaccwang/aigctrustdetect-coling2027-task1)
+
+Exploring multilingual LLM-generated text detection with embedding-based classification and model evaluation.
+
+`NLP` · `Python` · `PyTorch`
+
+## 🛠️ Tools & technologies
+
+Python · PyTorch · NumPy · CUDA · JavaScript · Git
+
+---
+
+Always curious about how to make AI systems more reliable, efficient, and useful.
