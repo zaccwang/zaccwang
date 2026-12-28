@@ -1,3 +1,5 @@
+![Applied AI & ML Systems](assets/banner.png)
+
 # Hi there 👋
 
 **Machine Learning Engineer | Applied AI & ML Systems**
